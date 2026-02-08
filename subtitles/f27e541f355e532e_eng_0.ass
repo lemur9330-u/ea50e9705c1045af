@@ -1,0 +1,592 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.55,0:00:07.72,Default,,0,0,0,,[Episode 2: Ghost=Human]
+Dialogue: 0,0:00:07.72,0:00:09.10,Default,,0,0,0,,[Episode 2: Ghost=Human]\NGuess what showed up.
+Dialogue: 0,0:00:09.09,0:00:11.80,Default,,0,0,0,,[Episode 2: Ghost=Human]
+Dialogue: 0,0:00:11.85,0:00:13.77,Default,,0,0,0,,[Conscription Notice:\NMogura Momoyuki]
+Dialogue: 0,0:00:13.81,0:00:15.02,Default,,0,0,0,,Totally let my guard down.
+Dialogue: 0,0:00:15.22,0:00:17.89,Default,,0,0,0,,I should've thought more\Nbefore going to battle.
+Dialogue: 0,0:00:17.94,0:00:19.78,Default,,0,0,0,,Really should’ve\Nimagined it better.
+Dialogue: 0,0:00:20.23,0:00:22.90,Default,,0,0,0,,Just when I bought my civilian\Nstatus with Showa-era savings...
+Dialogue: 0,0:00:22.94,0:00:25.57,Default,,0,0,0,,Right after that, boom,\NI got dragged into it.
+Dialogue: 0,0:00:26.03,0:00:28.78,Default,,0,0,0,,Guess I was way more\Nhyped than I realized.
+Dialogue: 0,0:00:28.78,0:00:31.99,Default,,0,0,0,,I was even happy when I\Npassed the draft exam back then.
+Dialogue: 0,0:00:32.70,0:00:34.20,Default,,0,0,0,,Felt like I’d been acknowledged.
+Dialogue: 0,0:00:34.83,0:00:37.29,Default,,0,0,0,,But once deployment\Nbecame real...
+Dialogue: 0,0:00:37.29,0:00:40.34,Default,,0,0,0,,Suddenly I saw my situation\Nfor what it was, and it hit me hard.
+Dialogue: 0,0:00:41.29,0:00:43.71,Default,,0,0,0,,You couldn’t refuse or anything?
+Dialogue: 0,0:00:44.17,0:00:45.96,Default,,0,0,0,,Yeah, not really\Nan option for me.
+Dialogue: 0,0:00:46.38,0:00:48.97,Default,,0,0,0,,First off, it was tough to\Neven say no to the draft exam.
+Dialogue: 0,0:00:49.22,0:00:53.31,Default,,0,0,0,,Then if you pass that, the\Nsummons shows up, and well...
+Dialogue: 0,0:00:53.30,0:00:54.72,Default,,0,0,0,,You’ve got no\Nexcuse to back out.
+Dialogue: 0,0:00:55.22,0:00:56.81,Default,,0,0,0,,I was classified as Type B.
+Dialogue: 0,0:00:57.18,0:01:00.02,Default,,0,0,0,,I was skinny, but thanks to\Nthe lights, I kept in decent health.
+Dialogue: 0,0:01:01.31,0:01:02.85,Default,,0,0,0,,Ah, you don’t know\Nwhat Type B is?
+Dialogue: 0,0:01:03.31,0:01:05.35,Default,,0,0,0,,Well, look it up later yourself.
+Dialogue: 0,0:01:05.69,0:01:07.61,Default,,0,0,0,,Magi probably gets that stuff.
+Dialogue: 0,0:01:07.86,0:01:11.28,Default,,0,0,0,,You caught on right away\Nwhen I mentioned 1942, after all.
+Dialogue: 0,0:01:11.28,0:01:12.49,Default,,0,0,0,,Impressive, really.
+Dialogue: 0,0:01:13.45,0:01:18.71,Default,,0,0,0,,Oh, and that engraving—it’s about\Nthe 7.62×39mm round, isn’t it?
+Dialogue: 0,0:01:19.33,0:01:20.42,Default,,0,0,0,,A rifle bullet.
+Dialogue: 0,0:01:20.83,0:01:21.87,Default,,0,0,0,,It was in movies too.
+Dialogue: 0,0:01:22.25,0:01:23.59,Default,,0,0,0,,Was it Kubrick’s film?
+Dialogue: 0,0:01:23.96,0:01:27.17,Default,,0,0,0,,And yesterday it was\NM1911 handgun, right?
+Dialogue: 0,0:01:27.21,0:01:27.71,Default,,0,0,0,,Right?
+Dialogue: 0,0:01:28.34,0:01:30.09,Default,,0,0,0,,So, you’re kinda\Ninto this stuff, huh?
+Dialogue: 0,0:01:30.47,0:01:31.85,Default,,0,0,0,,That’s why you know a bit.
+Dialogue: 0,0:01:32.22,0:01:33.47,Default,,0,0,0,,Yeah, I guess.
+Dialogue: 0,0:01:33.59,0:01:35.63,Default,,0,0,0,,I play a lot of FPS games.
+Dialogue: 0,0:01:35.68,0:01:36.47,Default,,0,0,0,,Ah, games huh?
+Dialogue: 0,0:01:37.06,0:01:39.81,Default,,0,0,0,,But it’s just a hobby, I’m not\Nlike an expert or anything...
+Dialogue: 0,0:01:39.93,0:01:41.68,Default,,0,0,0,,Sorry if I said something off.
+Dialogue: 0,0:01:42.02,0:01:45.19,Default,,0,0,0,,Ah, no no, I’m not trying\Nto judge or anything.
+Dialogue: 0,0:01:45.52,0:01:48.23,Default,,0,0,0,,Then I bet you know about the\NType 38 Infantry Rifle too, yeah?
+Dialogue: 0,0:01:48.40,0:01:50.78,Default,,0,0,0,,I used it myself, but\Nhonestly, I barely knew about it.
+Dialogue: 0,0:01:50.99,0:01:52.83,Default,,0,0,0,,What about the American one...
+Dialogue: 0,0:01:52.82,0:01:54.24,Default,,0,0,0,,Was it the Winchester?
+Dialogue: 0,0:01:54.99,0:01:56.07,Default,,0,0,0,,Well, anyway—
+Dialogue: 0,0:01:56.95,0:01:59.62,Default,,0,0,0,,Lemme tell ya, getting\Nhit by that hurts like hell.
+Dialogue: 0,0:02:01.46,0:02:04.80,Default,,0,0,0,,And more than that, aiming it at\Nsomeone? Not fun. Not even a little.
+Dialogue: 0,0:02:06.29,0:02:08.79,Default,,0,0,0,,Anyway, just an\Nold guy rambling.
+Dialogue: 0,0:02:08.84,0:02:09.76,Default,,0,0,0,,Sorry ‘bout that.
+Dialogue: 0,0:02:09.96,0:02:11.71,Default,,0,0,0,,But hey, they do\Nlook cool, no doubt.
+Dialogue: 0,0:02:11.72,0:02:14.39,Default,,0,0,0,,Even I thought they were\Nawesome when I saw the real thing.
+Dialogue: 0,0:02:15.22,0:02:16.43,Default,,0,0,0,,Games are fun too.
+Dialogue: 0,0:02:16.47,0:02:18.39,Default,,0,0,0,,I used to play in\Narcades, y’know?
+Dialogue: 0,0:02:18.43,0:02:20.39,Default,,0,0,0,,Yeah, I get why\Npeople get hooked on it.
+Dialogue: 0,0:02:20.77,0:02:22.31,Default,,0,0,0,,I want one too, honestly.
+Dialogue: 0,0:02:22.85,0:02:24.35,Default,,0,0,0,,But man, the\Nhardware’s expensive.
+Dialogue: 0,0:02:25.23,0:02:25.31,Default,,0,0,0,,[Scratching]
+Dialogue: 0,0:02:25.31,0:02:26.48,Default,,0,0,0,,[Scratching]\NStill, the battlefield’s a different story.
+Dialogue: 0,0:02:26.48,0:02:27.73,Default,,0,0,0,,Still, the battlefield’s a different story.
+Dialogue: 0,0:02:28.11,0:02:30.20,Default,,0,0,0,,I mean, I like war movies too.
+Dialogue: 0,0:02:30.78,0:02:32.66,Default,,0,0,0,,But reality’s nothing like them.
+Dialogue: 0,0:02:33.49,0:02:37.12,Default,,0,0,0,,The smell, the filth, the mosquitoes,\Npiss and shit, and hunger.
+Dialogue: 0,0:02:37.16,0:02:39.50,Default,,0,0,0,,Itchy, painful,\Nbullying from seniors.
+Dialogue: 0,0:02:39.49,0:02:41.99,Default,,0,0,0,,Body covered in grime,\Nmaggots in your wounds...
+Dialogue: 0,0:02:42.04,0:02:45.04,Default,,0,0,0,,When they say “Heads right,”\Nyour head better be to the right.
+Dialogue: 0,0:02:45.04,0:02:46.58,Default,,0,0,0,,I still dream about\Nit sometimes.
+Dialogue: 0,0:02:46.96,0:02:49.13,Default,,0,0,0,,Worst part is—I still see them.
+Dialogue: 0,0:02:49.46,0:02:50.92,Default,,0,0,0,,Ghosts. Loads of them.
+Dialogue: 0,0:02:50.92,0:02:53.51,Default,,0,0,0,,Friend, enemy—doesn’t\Nmatter. Just tons of them.
+Dialogue: 0,0:02:54.01,0:02:55.76,Default,,0,0,0,,It’s pathetic, honestly.
+Dialogue: 0,0:02:55.76,0:02:57.97,Default,,0,0,0,,I ended up with full-on\Ntrauma, like a proper case.
+Dialogue: 0,0:02:58.39,0:03:01.10,Default,,0,0,0,,That’s why I still can’t bring\Nmyself to buy a residence permit.
+Dialogue: 0,0:03:01.14,0:03:02.77,Default,,0,0,0,,Not that I’ve got\Nthe money either.
+Dialogue: 0,0:03:02.85,0:03:07.02,Default,,0,0,0,,I know if I bought one, I could\Nwork somewhere proper for a while...
+Dialogue: 0,0:03:07.02,0:03:09.94,Default,,0,0,0,,But I used up all the light\NI’d saved up back then.
+Dialogue: 0,0:03:09.94,0:03:11.57,Default,,0,0,0,,Had to start again from scratch.
+Dialogue: 0,0:03:12.90,0:03:14.90,Default,,0,0,0,,Wondering why\NI told you all this?
+Dialogue: 0,0:03:14.90,0:03:16.82,Default,,0,0,0,,I said it upfront, remember?
+Dialogue: 0,0:03:17.16,0:03:21.42,Default,,0,0,0,,Since you can see them now, if\Nyou ever spot any ghosts, let me know.
+Dialogue: 0,0:03:24.45,0:03:27.33,Default,,0,0,0,,Basically, I’m back to\Nsaving up firelight bit by bit.
+Dialogue: 0,0:03:27.62,0:03:29.79,Default,,0,0,0,,Honestly, I could use a hand.
+Dialogue: 0,0:03:29.79,0:03:33.17,Default,,0,0,0,,I worked so hard to save it up,\Nso I was crushed when I lost it.
+Dialogue: 0,0:03:33.71,0:03:36.80,Default,,0,0,0,,But if we see one, how do we contact\Nyou? You don’t have a phone, right?
+Dialogue: 0,0:03:36.84,0:03:37.59,Default,,0,0,0,,Nope.
+Dialogue: 0,0:03:37.59,0:03:40.05,Default,,0,0,0,,Call here or just come find me.
+Dialogue: 0,0:03:40.10,0:03:40.73,Default,,0,0,0,,That’s the number of the candy shop down the street.
+Dialogue: 0,0:03:40.72,0:03:42.31,Default,,0,0,0,,That’s the number of the candy shop down the street.\N[Guillotine Store]
+Dialogue: 0,0:03:42.31,0:03:42.44,Default,,0,0,0,,[Guillotine Store]
+Dialogue: 0,0:03:42.43,0:03:44.10,Default,,0,0,0,,You can leave a message there.
+Dialogue: 0,0:03:44.14,0:03:47.44,Default,,0,0,0,,I hang out there a lot anyway\Nsince they let me use the internet.
+Dialogue: 0,0:03:47.56,0:03:48.98,Default,,0,0,0,,He's bothersome, honestly.
+Dialogue: 0,0:03:50.56,0:03:55.11,Default,,0,0,0,,You’re probably thinking, “Why’s\Nhe telling us all this in such detail?”
+Dialogue: 0,0:03:55.86,0:03:56.03,Default,,0,0,0,,Well, truth is, I was hoping to get a little sympathy. I admit it.
+Dialogue: 0,0:03:56.03,0:04:00.24,Default,,0,0,0,,Well, truth is, I was hoping to get a little sympathy. I admit it.\N[Scratching]
+Dialogue: 0,0:04:00.24,0:04:00.57,Default,,0,0,0,,[Scratching]
+Dialogue: 0,0:04:00.57,0:04:01.74,Default,,0,0,0,,But more than that...
+Dialogue: 0,0:04:02.16,0:04:06.75,Default,,0,0,0,,Having someone to talk to turns\Nreally matters more than people think.
+Dialogue: 0,0:04:07.96,0:04:08.17,Default,,0,0,0,,[Liver]
+Dialogue: 0,0:04:08.17,0:04:10.38,Default,,0,0,0,,[Liver]\NYou guys have been really kind.
+Dialogue: 0,0:04:10.38,0:04:10.42,Default,,0,0,0,,[Liver]
+Dialogue: 0,0:04:10.42,0:04:12.21,Default,,0,0,0,,[Liver]\NI ended up saying more than I planned.
+Dialogue: 0,0:04:12.21,0:04:12.38,Default,,0,0,0,,I ended up saying more than I planned.
+Dialogue: 0,0:04:12.38,0:04:15.22,Default,,0,0,0,,And you both sat there,\Nlooking like a couple of guys,
+Dialogue: 0,0:04:15.26,0:04:16.80,Default,,0,0,0,,and didn’t interrupt or laugh.
+Dialogue: 0,0:04:17.13,0:04:17.84,Default,,0,0,0,,Thanks for that.
+Dialogue: 0,0:04:18.30,0:04:20.97,Default,,0,0,0,,Even if you never reach\Nout again, I won’t be mad.
+Dialogue: 0,0:04:21.01,0:04:22.80,Default,,0,0,0,,Thanks for the\Nliver too—I'll eat it.
+Dialogue: 0,0:04:23.26,0:04:23.76,Default,,0,0,0,,[Mogura bathhouse]
+Dialogue: 0,0:04:23.76,0:04:25.68,Default,,0,0,0,,[Mogura bathhouse]\NI actually think he’s telling the truth.
+Dialogue: 0,0:04:25.68,0:04:26.81,Default,,0,0,0,,[Mogura bathhouse]
+Dialogue: 0,0:04:26.81,0:04:29.86,Default,,0,0,0,,[Mogura bathhouse]\NThough yeah, it could just be some weird cult or something...
+Dialogue: 0,0:04:29.85,0:04:29.98,Default,,0,0,0,,[Mogura bathhouse]
+Dialogue: 0,0:04:30.35,0:04:31.81,Default,,0,0,0,,Right, about that...
+Dialogue: 0,0:04:31.81,0:04:33.69,Default,,0,0,0,,I just remembered\Nsomething clearly.
+Dialogue: 0,0:04:34.32,0:04:36.82,Default,,0,0,0,,Back home, my family\Nlives out in the countryside,
+Dialogue: 0,0:04:36.86,0:04:39.36,Default,,0,0,0,,and in this old shed we have\Npictures of my great-grandpa.
+Dialogue: 0,0:04:39.70,0:04:40.87,Default,,0,0,0,,And among them...
+Dialogue: 0,0:04:41.66,0:04:44.70,Default,,0,0,0,,When I first saw Mogura-san,\NI thought he looked familiar.
+Dialogue: 0,0:04:44.99,0:04:48.20,Default,,0,0,0,,Those old black-and-white\Nphotos really stand out, you know?
+Dialogue: 0,0:04:48.58,0:04:51.21,Default,,0,0,0,,My great-grandpa\Nhad some wild stories.
+Dialogue: 0,0:04:51.21,0:04:53.17,Default,,0,0,0,,Like swimming home\Nacross the sea after the war.
+Dialogue: 0,0:04:53.17,0:04:55.92,Default,,0,0,0,,Or drinking jet fuel\Ninstead of booze.
+Dialogue: 0,0:04:56.71,0:04:58.80,Default,,0,0,0,,It’s not exactly funny,\Nbut damn, that’s insane.
+Dialogue: 0,0:04:59.26,0:05:04.22,Default,,0,0,0,,One of his stories was that he got\Nbadly injured but recovered overnight.
+Dialogue: 0,0:05:04.60,0:05:07.77,Default,,0,0,0,,And that was around the same\Ntime as the date on that photo.
+Dialogue: 0,0:05:09.27,0:05:12.52,Default,,0,0,0,,I always took it with a\Ngrain of salt, but if it’s true...
+Dialogue: 0,0:05:12.73,0:05:15.28,Default,,0,0,0,,Then maybe I’m even alive\Ntoday because of Mogura-san.
+Dialogue: 0,0:05:16.02,0:05:18.69,Default,,0,0,0,,If he really saw that many\Nghosts on the battlefield,
+Dialogue: 0,0:05:18.69,0:05:22.82,Default,,0,0,0,,I figured he must’ve absorbed\Nmore light than he used.
+Dialogue: 0,0:05:23.45,0:05:25.91,Default,,0,0,0,,Even if he couldn’t really\Nmove around freely in the army.
+Dialogue: 0,0:05:26.83,0:05:30.67,Default,,0,0,0,,Still, maybe Mogura used more of\Nthat light helping others than himself.
+Dialogue: 0,0:05:30.66,0:05:32.75,Default,,0,0,0,,That could explain it.
+Dialogue: 0,0:05:34.29,0:05:36.92,Default,,0,0,0,,I was too scared to ask\Nwhat really happened...
+Dialogue: 0,0:05:37.38,0:05:39.42,Default,,0,0,0,,But I don’t think\Nhe’s a bad person.
+Dialogue: 0,0:05:39.92,0:05:41.88,Default,,0,0,0,,Is that too naive of me?
+Dialogue: 0,0:05:43.34,0:05:44.26,Default,,0,0,0,,Maybe a little.
+Dialogue: 0,0:05:44.76,0:05:49.31,Default,,0,0,0,,Nowadays, helping someone that shady\Nwould probably get you called an idiot.
+Dialogue: 0,0:05:52.10,0:05:53.85,Default,,0,0,0,,Still, I don’t think\Nyou’re wrong.
+Dialogue: 0,0:05:57.61,0:05:58.49,Default,,0,0,0,,Hey!
+Dialogue: 0,0:05:59.36,0:06:02.20,Default,,0,0,0,,Some of us had zero sweet\Nmemories growing up, okay?
+Dialogue: 0,0:06:02.65,0:06:06.03,Default,,0,0,0,,Watching you two flirt in front of\Npeople’s houses just pisses me off.
+Dialogue: 0,0:06:06.58,0:06:08.54,Default,,0,0,0,,Damn you guys, must be nice!
+Dialogue: 0,0:06:08.83,0:06:11.17,Default,,0,0,0,,Did you seriously come\Nout here just to yell that?
+Dialogue: 0,0:06:11.29,0:06:12.29,Default,,0,0,0,,Listen up.
+Dialogue: 0,0:06:12.87,0:06:14.87,Default,,0,0,0,,If you didn’t have sweet\Nmemories in your youth,
+Dialogue: 0,0:06:14.92,0:06:16.63,Default,,0,0,0,,you won’t suddenly grow\Nthem when you’re old.
+Dialogue: 0,0:06:16.67,0:06:19.30,Default,,0,0,0,,Yeah, but like, what era\Nare you even talking about?
+Dialogue: 0,0:06:19.34,0:06:22.01,Default,,0,0,0,,I'm a grown man whose main\Nyouthful memories are dealing
+Dialogue: 0,0:06:22.05,0:06:23.68,Default,,0,0,0,,with obsessive\Nyandere girls, okay?
+Dialogue: 0,0:06:24.13,0:06:27.72,Default,,0,0,0,,God, no one wants to hear\Nabout your emotional trauma stew!
+Dialogue: 0,0:06:28.06,0:06:28.94,Default,,0,0,0,,Damn it!
+Dialogue: 0,0:06:29.01,0:06:30.97,Default,,0,0,0,,Why can't someone\Nlike that show up for me?
+Dialogue: 0,0:06:31.06,0:06:33.73,Default,,0,0,0,,A sweet, kinda naughty\Nperson to talk to...
+Dialogue: 0,0:06:34.19,0:06:35.86,Default,,0,0,0,,I’m seriously jealous, man.
+Dialogue: 0,0:06:36.52,0:06:38.86,Default,,0,0,0,,Wait, what do you even\Nmean by “kinda naughty”?
+Dialogue: 0,0:06:39.32,0:06:41.45,Default,,0,0,0,,Introduce me if you\Nknow someone like that.
+Dialogue: 0,0:06:41.61,0:06:43.28,Default,,0,0,0,,Yeah, call me about that too!
+Dialogue: 0,0:06:43.49,0:06:44.49,Default,,0,0,0,,Damn it!
+Dialogue: 0,0:06:45.41,0:06:47.70,Default,,0,0,0,,Maybe we really shouldn’t\Nget involved after all.
+Dialogue: 0,0:06:48.16,0:06:50.37,Default,,0,0,0,,You know that’s a\Nclassic death flag, right?
+Dialogue: 0,0:06:52.33,0:06:54.33,Default,,0,0,0,,[Guillotine store]
+Dialogue: 0,0:06:56.17,0:06:58.59,Default,,0,0,0,,That candy shop from\Nearlier, must be that one.
+Dialogue: 0,0:06:59.42,0:07:01.01,Default,,0,0,0,,That was Yae-chan’s\Ngreat-grandpa?
+Dialogue: 0,0:07:01.88,0:07:03.22,Default,,0,0,0,,Wow, time really flies...
+Dialogue: 0,0:07:03.92,0:07:05.46,Default,,0,0,0,,[100 yen shop]
+Dialogue: 0,0:07:05.51,0:07:06.80,Default,,0,0,0,,Hey, toss this trash out.
+Dialogue: 0,0:07:06.93,0:07:07.06,Default,,0,0,0,,[100 Yen Home]
+Dialogue: 0,0:07:07.05,0:07:08.64,Default,,0,0,0,,[100 Yen Home]\NThank you very much.
+Dialogue: 0,0:07:08.64,0:07:09.18,Default,,0,0,0,,[100 Yen Home]
+Dialogue: 0,0:07:09.18,0:07:12.73,Default,,0,0,0,,[100 Yen Home]\NDamn it! Just ‘cause it’s a 100-yen store, they think they can treat staff like crap!
+Dialogue: 0,0:07:12.72,0:07:12.80,Default,,0,0,0,,Damn it! Just ‘cause it’s a 100-yen store, they think they can treat staff like crap!
+Dialogue: 0,0:07:13.77,0:07:14.60,Default,,0,0,0,,What’s up, boss?
+Dialogue: 0,0:07:14.81,0:07:16.14,Default,,0,0,0,,That guy just shoplifted.
+Dialogue: 0,0:07:16.31,0:07:18.94,Default,,0,0,0,,He paid for one thing but\Ngrabbed five more unpaid.
+Dialogue: 0,0:07:19.40,0:07:20.19,Default,,0,0,0,,Wait, what?
+Dialogue: 0,0:07:22.73,0:07:25.11,Default,,0,0,0,,Magi, don’t hesitate.\NGo for the eyes!
+Dialogue: 0,0:07:25.32,0:07:26.15,Default,,0,0,0,,How, exactly?
+Dialogue: 0,0:07:26.49,0:07:27.20,Default,,0,0,0,,Hey, sir—
+Dialogue: 0,0:07:27.24,0:07:29.37,Default,,0,0,0,,You haven’t paid\Nyet, buddy! You punk!
+Dialogue: 0,0:07:29.58,0:07:32.17,Default,,0,0,0,,Can ghosts even shoplift?
+Dialogue: 0,0:07:32.37,0:07:33.87,Default,,0,0,0,,Hey! You stealing stuff?!
+Dialogue: 0,0:07:34.29,0:07:34.87,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:34.91,0:07:35.87,Default,,0,0,0,,Should I catch him?
+Dialogue: 0,0:07:36.16,0:07:36.74,Default,,0,0,0,,Wait, what?
+Dialogue: 0,0:07:43.34,0:07:44.05,Default,,0,0,0,,Oops.
+Dialogue: 0,0:07:44.09,0:07:45.88,Default,,0,0,0,,I told you I don’t\Nhave a license, right?
+Dialogue: 0,0:07:46.18,0:07:49.56,Default,,0,0,0,,Can’t get any certification without\NID, and I’ve got none of those.
+Dialogue: 0,0:07:49.80,0:07:51.26,Default,,0,0,0,,Train fares are expensive too.
+Dialogue: 0,0:07:51.60,0:07:55.06,Default,,0,0,0,,But I can ride a\Nbike at 70 km/h now!
+Dialogue: 0,0:07:55.43,0:07:56.51,Default,,0,0,0,,Hard-working idiot.
+Dialogue: 0,0:07:56.81,0:07:59.65,Default,,0,0,0,,Seriously, considering his life\Nsituation, he’s way too reckless.
+Dialogue: 0,0:07:59.65,0:08:00.07,Default,,0,0,0,,[Minuki grilled meat shop]
+Dialogue: 0,0:08:00.06,0:08:01.94,Default,,0,0,0,,[Minuki grilled meat shop]\NHe might actually have a shot at pro cycling.
+Dialogue: 0,0:08:01.94,0:08:01.98,Default,,0,0,0,,[Minuki grilled meat shop]
+Dialogue: 0,0:08:01.98,0:08:04.44,Default,,0,0,0,,[Minuki grilled meat shop]\NOh, but that requires a national license too, doesn’t it?
+Dialogue: 0,0:08:04.44,0:08:04.69,Default,,0,0,0,,[Minuki grilled meat shop]
+Dialogue: 0,0:08:04.69,0:08:06.11,Default,,0,0,0,,[Minuki grilled meat shop]\NSo? What about you?
+Dialogue: 0,0:08:06.11,0:08:07.03,Default,,0,0,0,,[Minuki grilled meat shop]
+Dialogue: 0,0:08:07.07,0:08:08.91,Default,,0,0,0,,Anything weird\Nhappen since then?
+Dialogue: 0,0:08:08.95,0:08:10.04,Default,,0,0,0,,Weird like what?
+Dialogue: 0,0:08:10.28,0:08:13.70,Default,,0,0,0,,I dunno, like your first-ever\Nghost photo or something?
+Dialogue: 0,0:08:14.20,0:08:15.83,Default,,0,0,0,,Ah, never mind. Hopefully not.
+Dialogue: 0,0:08:16.00,0:08:16.38,Default,,0,0,0,,[Ramen shop]
+Dialogue: 0,0:08:16.37,0:08:19.75,Default,,0,0,0,,[Ramen shop]\NWait, is that kind of thing likely to happen now?
+Dialogue: 0,0:08:19.75,0:08:19.79,Default,,0,0,0,,[Ramen shop]
+Dialogue: 0,0:08:19.79,0:08:21.04,Default,,0,0,0,,[Ramen shop]\NMagi! Did you take care of it?
+Dialogue: 0,0:08:21.04,0:08:21.37,Default,,0,0,0,,Magi! Did you take care of it?
+Dialogue: 0,0:08:22.59,0:08:25.01,Default,,0,0,0,,Cops are annoying, just\Nsmooth-talk your way out of it.
+Dialogue: 0,0:08:25.01,0:08:26.68,Default,,0,0,0,,Oh, and if any expired\Nsnacks come up,
+Dialogue: 0,0:08:26.67,0:08:27.71,Default,,0,0,0,,hook me up next time.
+Dialogue: 0,0:08:28.34,0:08:28.55,Default,,0,0,0,,[Public bar]
+Dialogue: 0,0:08:28.55,0:08:32.14,Default,,0,0,0,,[Public bar]\NHis insane speed is likely due to his chaotic living situation.
+Dialogue: 0,0:08:32.14,0:08:32.43,Default,,0,0,0,,[Public bar]
+Dialogue: 0,0:08:32.43,0:08:34.43,Default,,0,0,0,,[Public bar]\NAlso, lube that damn bike already.
+Dialogue: 0,0:08:35.47,0:08:36.55,Default,,0,0,0,,That guy just now...
+Dialogue: 0,0:08:36.56,0:08:37.81,Default,,0,0,0,,Uh—nah, nothing.
+Dialogue: 0,0:08:37.81,0:08:41.40,Default,,0,0,0,,Alright, then. Let’s rough him\Nup a bit before the cops get here.
+Dialogue: 0,0:08:42.06,0:08:42.98,Default,,0,0,0,,No! That’s not okay!
+Dialogue: 0,0:08:43.32,0:08:47.03,Default,,0,0,0,,You know shrinkage from shoplifting\Ndirectly affects my bonus, right?
+Dialogue: 0,0:08:47.36,0:08:49.36,Default,,0,0,0,,Screw the rights\Nof some shoplifter.
+Dialogue: 0,0:08:49.61,0:08:52.45,Default,,0,0,0,,“If you want security cameras,\Npay for them yourself,” they said.
+Dialogue: 0,0:08:52.45,0:08:54.20,Default,,0,0,0,,Screw that! Damn HQ!
+Dialogue: 0,0:08:54.20,0:08:55.95,Default,,0,0,0,,Let the useless\Nadmin department pay!
+Dialogue: 0,0:08:56.50,0:08:58.63,Default,,0,0,0,,Let’s report them\Nto HR or something.
+Dialogue: 0,0:08:58.87,0:09:01.46,Default,,0,0,0,,Even Kaneda-san’s probably\Njust following orders from above.
+Dialogue: 0,0:09:01.75,0:09:04.38,Default,,0,0,0,,Fine, I’ll turn every single\Ncase into a police report.
+Dialogue: 0,0:09:04.38,0:09:06.34,Default,,0,0,0,,I’ll tank HQ’s reputation\Nuntil it crumbles.
+Dialogue: 0,0:09:06.59,0:09:08.47,Default,,0,0,0,,That’s my current life goal.
+Dialogue: 0,0:09:08.80,0:09:11.18,Default,,0,0,0,,Or I’ll just straight-up\Nmurder a shoplifter.
+Dialogue: 0,0:09:11.43,0:09:14.43,Default,,0,0,0,,Even if I do, I’d be out\Nin a few years, right?
+Dialogue: 0,0:09:14.47,0:09:16.10,Default,,0,0,0,,Let’s just do it, Magi.
+Dialogue: 0,0:09:17.81,0:09:20.31,Default,,0,0,0,,Our justice system\Nseriously needs reform.
+Dialogue: 0,0:09:20.81,0:09:23.40,Default,,0,0,0,,Boss Sukekiyo, I\Nthink you need a break.
+Dialogue: 0,0:09:24.65,0:09:29.24,Default,,0,0,0,,Magi, full-time workers don’t\Nget breaks. Haha, hilarious, right?
+Dialogue: 0,0:09:29.78,0:09:32.74,Default,,0,0,0,,Wait—hold up. “Boss Sukekiyo”?
+Dialogue: 0,0:09:33.03,0:09:36.24,Default,,0,0,0,,Wait, don’t tell me the staff\Ncalls me that behind my back?
+Dialogue: 0,0:09:36.24,0:09:38.08,Default,,0,0,0,,Uhh, yeah, sorry...
+Dialogue: 0,0:09:38.29,0:09:40.96,Default,,0,0,0,,But like—it’s meant\Naffectionately! Really!
+Dialogue: 0,0:09:41.04,0:09:44.50,Default,,0,0,0,,Dude, Sukekiyo is literally the poster\Nboy for “creepy and unapproachable.”
+Dialogue: 0,0:09:45.13,0:09:46.30,Default,,0,0,0,,Come on, it’s not that bad.
+Dialogue: 0,0:09:46.30,0:09:47.18,Default,,0,0,0,,[Hit]
+Dialogue: 0,0:09:47.21,0:09:47.88,Default,,0,0,0,,Well...
+Dialogue: 0,0:09:48.30,0:09:51.97,Default,,0,0,0,,Alright, next time someone\Nshoplifts, here’s what we’ll do...
+Dialogue: 0,0:09:52.38,0:09:56.01,Default,,0,0,0,,Between Fujimura and all this, maybe\Nghost aren’t the scariest thing after all.
+Dialogue: 0,0:09:56.01,0:09:56.93,Default,,0,0,0,,[Green tea]
+Dialogue: 0,0:09:56.93,0:09:58.02,Default,,0,0,0,,That’s what happened.
+Dialogue: 0,0:09:58.56,0:10:00.98,Default,,0,0,0,,But after seeing Mogura, I\Nguess I should be grateful
+Dialogue: 0,0:10:00.98,0:10:02.69,Default,,0,0,0,,I even have a\Npart-time job like this.
+Dialogue: 0,0:10:02.77,0:10:04.19,Default,,0,0,0,,Poor Sukekiyo...
+Dialogue: 0,0:10:05.11,0:10:07.40,Default,,0,0,0,,My part-time job’s\Npretty chill, honestly.
+Dialogue: 0,0:10:07.65,0:10:08.94,Default,,0,0,0,,Been at the café for 3 years.
+Dialogue: 0,0:10:09.15,0:10:10.61,Default,,0,0,0,,Three years? That’s a while.
+Dialogue: 0,0:10:11.03,0:10:12.20,Default,,0,0,0,,Yeah, it’s a good place.
+Dialogue: 0,0:10:12.53,0:10:16.37,Default,,0,0,0,,We just got a new hire\Ntoo. She’s young—15.
+Dialogue: 0,0:10:16.62,0:10:19.25,Default,,0,0,0,,Huh, so she’s a first-year.\NThat’s impressive.
+Dialogue: 0,0:10:19.49,0:10:19.99,Default,,0,0,0,,[Munching]
+Dialogue: 0,0:10:20.00,0:10:22.46,Default,,0,0,0,,[Munching]\NI’m Shio Inukai! I love food!
+Dialogue: 0,0:10:22.46,0:10:22.84,Default,,0,0,0,,[Munching]
+Dialogue: 0,0:10:22.83,0:10:25.67,Default,,0,0,0,,[Munching]\NWait—did her intro just nuke her own IQ?
+Dialogue: 0,0:10:25.67,0:10:25.75,Default,,0,0,0,,[Munching]
+Dialogue: 0,0:10:25.75,0:10:27.88,Default,,0,0,0,,[Munching]\NThe staff meals here are really tasty!
+Dialogue: 0,0:10:27.88,0:10:28.59,Default,,0,0,0,,[Munching]
+Dialogue: 0,0:10:28.59,0:10:30.38,Default,,0,0,0,,[Munching]\NAsk Kirihara if you’ve got questions.
+Dialogue: 0,0:10:30.38,0:10:30.80,Default,,0,0,0,,[Munching]
+Dialogue: 0,0:10:30.80,0:10:33.14,Default,,0,0,0,,[Munching]\NI’m Yaeko Kirihara, a college student.
+Dialogue: 0,0:10:33.13,0:10:33.30,Default,,0,0,0,,I’m Yaeko Kirihara, a college student.
+Dialogue: 0,0:10:33.55,0:10:34.47,Default,,0,0,0,,Just call me Yaeko.
+Dialogue: 0,0:10:34.89,0:10:38.27,Default,,0,0,0,,I’m Shio Inukai, first-year in\Nhigh school. And I love food.
+Dialogue: 0,0:10:38.68,0:10:42.64,Default,,0,0,0,,Okay but... why are all\Nyour preferences so vague?
+Dialogue: 0,0:10:42.98,0:10:43.52,Default,,0,0,0,,Huh!?
+Dialogue: 0,0:10:43.64,0:10:45.64,Default,,0,0,0,,But like, isn’t\Nfood just amazing?
+Dialogue: 0,0:10:46.23,0:10:46.81,Default,,0,0,0,,Well, yeah.
+Dialogue: 0,0:10:47.19,0:10:49.28,Default,,0,0,0,,What year are you in, Yaeko?
+Dialogue: 0,0:10:49.57,0:10:50.45,Default,,0,0,0,,Third year.
+Dialogue: 0,0:10:50.48,0:10:51.77,Default,,0,0,0,,No way! You don’t look it.
+Dialogue: 0,0:10:53.28,0:10:54.82,Default,,0,0,0,,Oh, this is the uniform.
+Dialogue: 0,0:10:54.86,0:10:57.24,Default,,0,0,0,,Floor staff wears this.\NI work in the kitchen.
+Dialogue: 0,0:10:57.57,0:10:57.95,Default,,0,0,0,,Got it!
+Dialogue: 0,0:10:58.49,0:11:01.03,Default,,0,0,0,,This is my first job,\Nso I’m kinda nervous.
+Dialogue: 0,0:11:04.29,0:11:07.25,Default,,0,0,0,,She got the entire\NAlps with that energy.
+Dialogue: 0,0:11:07.46,0:11:09.17,Default,,0,0,0,,For a minor, she’s wild.
+Dialogue: 0,0:11:09.71,0:11:12.00,Default,,0,0,0,,[Grinning]
+Dialogue: 0,0:11:12.01,0:11:15.60,Default,,0,0,0,,That IQ drop intro and\Nawkward silence combo... brutal.
+Dialogue: 0,0:11:18.10,0:11:22.35,Default,,0,0,0,,So, Magi the Seminar Chief,\Ngot any wise takes on that?
+Dialogue: 0,0:11:22.85,0:11:24.69,Default,,0,0,0,,Keep it within one page, please.
+Dialogue: 0,0:11:27.02,0:11:30.27,Default,,0,0,0,,Listen me Magi, will ya?
+Dialogue: 0,0:11:30.27,0:11:32.90,Default,,0,0,0,,All the customers were\Ntotally watching her.
+Dialogue: 0,0:11:33.03,0:11:35.99,Default,,0,0,0,,What’s so great about\Nthe Alps, anyway?
+Dialogue: 0,0:11:35.99,0:11:38.28,Default,,0,0,0,,Is the Kanto Plain\Nnot good enough?
+Dialogue: 0,0:11:38.57,0:11:41.24,Default,,0,0,0,,Hey, hey, hey, hey, hey.
+Dialogue: 0,0:11:41.49,0:11:44.45,Default,,0,0,0,,Wow, I never thought I’d see\NYaeko get more insecure than me.
+Dialogue: 0,0:11:46.04,0:11:50.46,Default,,0,0,0,,Having someone to talk to is more\Nimportant in life than people realize.
+Dialogue: 0,0:11:51.17,0:11:55.59,Default,,0,0,0,,Honestly, I think I’m having\Na pretty great time right now.
+Dialogue: 0,0:11:56.88,0:11:57.96,Default,,0,0,0,,Oh—it’s from Shio.
+Dialogue: 0,0:11:58.68,0:12:00.60,Default,,0,0,0,,Right, we had\Nthat welcome party.
+Dialogue: 0,0:12:01.05,0:12:03.60,Default,,0,0,0,,Man, we never had anything\Nlike that where I worked.
+Dialogue: 0,0:12:04.52,0:12:07.19,Default,,0,0,0,,She’s sending pics\Nfrom that day now.
+Dialogue: 0,0:12:07.23,0:12:07.98,Default,,0,0,0,,Huh?
+Dialogue: 0,0:12:08.19,0:12:09.19,Default,,0,0,0,,[Shocked!]
+Dialogue: 0,0:12:11.15,0:12:12.48,Default,,0,0,0,,[Drawer street]
+Dialogue: 0,0:12:13.94,0:12:15.28,Default,,0,0,0,,It’s really there.
+Dialogue: 0,0:12:15.94,0:12:18.11,Default,,0,0,0,,Honestly, if this\Nstreet didn’t exist,
+Dialogue: 0,0:12:18.16,0:12:21.41,Default,,0,0,0,,I probably would’ve just\Nchalked it all up to being drunk.
+Dialogue: 0,0:12:21.70,0:12:21.87,Default,,0,0,0,,[Yam chips, Donuts]
+Dialogue: 0,0:12:21.87,0:12:25.54,Default,,0,0,0,,[Yam chips, Donuts]\NI’m just gonna blame all the creepy stuff on him and let him handle it.
+Dialogue: 0,0:12:25.54,0:12:25.92,Default,,0,0,0,,[Yam chips, Donuts]
+Dialogue: 0,0:12:25.91,0:12:29.46,Default,,0,0,0,,[Guillotine Store]
+Dialogue: 0,0:12:30.46,0:12:32.25,Default,,0,0,0,,Hmm-hmm-hmm-hmm-hmm-hmm...
+Dialogue: 0,0:12:32.75,0:12:34.17,Default,,0,0,0,,Is he singing something?
+Dialogue: 0,0:12:35.05,0:12:37.01,Default,,0,0,0,,He’s going all out\Non "GET WILD."
+Dialogue: 0,0:12:37.55,0:12:39.51,Default,,0,0,0,,But he’s kinda shaky\Non the lyrics midway.
+Dialogue: 0,0:12:40.05,0:12:42.09,Default,,0,0,0,,Why the hell is he so loud...
+Dialogue: 0,0:12:42.10,0:12:43.39,Default,,0,0,0,,I kinda just wanna go home.
+Dialogue: 0,0:12:43.51,0:12:46.22,Default,,0,0,0,,He’s scarier than\Nghosts or real people.
+Dialogue: 0,0:12:47.48,0:12:49.19,Default,,0,0,0,,C’mon, he just loves it.
+Dialogue: 0,0:12:49.69,0:12:50.61,Default,,0,0,0,,Music’s awesome, man.
+Dialogue: 0,0:12:51.10,0:12:53.65,Default,,0,0,0,,Once you learn a song, you\Ncan enjoy it even after death.
+Dialogue: 0,0:12:54.27,0:12:56.94,Default,,0,0,0,,Even spirits gather at\Nmusic festivals, y’know?
+Dialogue: 0,0:12:57.28,0:12:59.07,Default,,0,0,0,,It’s a culture worth protecting.
+Dialogue: 0,0:13:00.16,0:13:00.99,Default,,0,0,0,,Huh, really?
+Dialogue: 0,0:13:01.53,0:13:03.53,Default,,0,0,0,,Guess I’ll feel weird\Nat festivals now.
+Dialogue: 0,0:13:03.78,0:13:06.41,Default,,0,0,0,,When I hear a good\Nsong at a record café,
+Dialogue: 0,0:13:06.62,0:13:09.33,Default,,0,0,0,,I ask them to play it\Nagain till I memorize it.
+Dialogue: 0,0:13:09.79,0:13:11.08,Default,,0,0,0,,What a pain of a customer.
+Dialogue: 0,0:13:12.13,0:13:13.17,Default,,0,0,0,,Oh, hey there.
+Dialogue: 0,0:13:13.21,0:13:17.13,Default,,0,0,0,,Then I use the candy shop's\NWi-Fi to search the track online.
+Dialogue: 0,0:13:17.38,0:13:20.68,Default,,0,0,0,,You're way too good at sneaky freeloading techniques.
+Dialogue: 0,0:13:21.09,0:13:21.13,Default,,0,0,0,,[Wakame udon Miso Ramen]
+Dialogue: 0,0:13:21.13,0:13:22.09,Default,,0,0,0,,[Wakame udon Miso Ramen]\NThen I find a way to record it on cassette.
+Dialogue: 0,0:13:22.09,0:13:23.59,Default,,0,0,0,,[Wakame udon Miso Ramen]\N[Yam chips]
+Dialogue: 0,0:13:23.60,0:13:24.56,Default,,0,0,0,,[Wakame udon Miso Ramen]\NWhat is this, the Showa era?
+Dialogue: 0,0:13:24.56,0:13:25.69,Default,,0,0,0,,[Wakame udon Miso Ramen]
+Dialogue: 0,0:13:25.68,0:13:26.93,Default,,0,0,0,,[Wakame udon Miso Ramen]\NCan’t help it, man.
+Dialogue: 0,0:13:26.93,0:13:27.35,Default,,0,0,0,,[Wakame udon Miso Ramen]
+Dialogue: 0,0:13:27.35,0:13:28.89,Default,,0,0,0,,[Wakame udon Miso Ramen]\NCan’t even get a phone contract.
+Dialogue: 0,0:13:28.89,0:13:29.47,Default,,0,0,0,,[Wakame udon Miso Ramen]
+Dialogue: 0,0:13:29.48,0:13:31.69,Default,,0,0,0,,[Wakame udon Miso Ramen]\NCDs and LPs are expensive as hell too.
+Dialogue: 0,0:13:31.69,0:13:32.11,Default,,0,0,0,,[Wakame udon Miso Ramen]
+Dialogue: 0,0:13:32.48,0:13:35.94,Default,,0,0,0,,Cassettes work without\NWi-Fi. That’s pretty genius tech.
+Dialogue: 0,0:13:36.28,0:13:38.62,Default,,0,0,0,,Cassettes are kinda\Nluxurious, honestly.
+Dialogue: 0,0:13:38.61,0:13:41.78,Default,,0,0,0,,Think about it—back in the Edo era,\Nlive was the only way to hear music.
+Dialogue: 0,0:13:41.78,0:13:43.82,Default,,0,0,0,,Dude, how old are you?
+Dialogue: 0,0:13:44.32,0:13:45.15,Default,,0,0,0,,Wait, no—what are\Nwe even talking about?
+Dialogue: 0,0:13:45.66,0:13:48.87,Default,,0,0,0,,This isn’t why I came here!
+Dialogue: 0,0:13:49.66,0:13:51.08,Default,,0,0,0,,Whoa, why sudden switch?
+Dialogue: 0,0:13:51.21,0:13:53.80,Default,,0,0,0,,You just really don’t know\Nwhen to shut up, huh?
+Dialogue: 0,0:13:53.83,0:13:54.87,Default,,0,0,0,,Oh really now?
+Dialogue: 0,0:13:55.17,0:13:58.13,Default,,0,0,0,,The older you get, the\Nlonger your rambles get.
+Dialogue: 0,0:13:58.92,0:14:02.05,Default,,0,0,0,,So? Did the spirit send\Nyou to tell us something?
+Dialogue: 0,0:14:02.30,0:14:03.68,Default,,0,0,0,,Or are you here for advice?
+Dialogue: 0,0:14:05.05,0:14:08.93,Default,,0,0,0,,Hmm... Maybe like, “I caught a\Nghost on camera! What do I do!?”
+Dialogue: 0,0:14:09.81,0:14:12.86,Default,,0,0,0,,Yeah. Paranormal\Nstuff with electronics—
+Dialogue: 0,0:14:12.85,0:14:14.27,Default,,0,0,0,,It’s super common nowadays.
+Dialogue: 0,0:14:14.52,0:14:17.82,Default,,0,0,0,,Static on TV, weird camera\Nglitches, strange voices on the phone...
+Dialogue: 0,0:14:17.98,0:14:19.52,Default,,0,0,0,,You’ve heard\Nthose stories, right?
+Dialogue: 0,0:14:19.57,0:14:21.11,Default,,0,0,0,,Enough with the spooky tales.
+Dialogue: 0,0:14:21.11,0:14:22.78,Default,,0,0,0,,I don’t get the logic,
+Dialogue: 0,0:14:22.82,0:14:25.99,Default,,0,0,0,,but if it’s your\Nfault fix it, okay?
+Dialogue: 0,0:14:27.70,0:14:32.29,Default,,0,0,0,,Right. Well, to address the\Nscary part, this might just solve it.
+Dialogue: 0,0:14:33.71,0:14:37.26,Default,,0,0,0,,So this ghost photo...\Nthis is what I see in it.
+Dialogue: 0,0:14:37.25,0:14:38.67,Default,,0,0,0,,How about you guys?
+Dialogue: 0,0:14:38.80,0:14:39.68,Default,,0,0,0,,Huh?
+Dialogue: 0,0:14:39.92,0:14:43.05,Default,,0,0,0,,Look, ghosts are just\Ndead people, alright?
+Dialogue: 0,0:14:43.30,0:14:46.14,Default,,0,0,0,,Don’t treat them like enemies\Njust because they look creepy.
+Dialogue: 0,0:14:46.43,0:14:48.22,Default,,0,0,0,,Actually... they look kinda fun.
+Dialogue: 0,0:14:48.85,0:14:50.52,Default,,0,0,0,,Well yeah—they’re still people.
+Dialogue: 0,0:14:51.14,0:14:53.64,Default,,0,0,0,,It’s kind of a blur for me.
+Dialogue: 0,0:14:54.10,0:14:56.77,Default,,0,0,0,,I see a bunch of black\Neyes staring at me.
+Dialogue: 0,0:14:57.02,0:14:57.69,Default,,0,0,0,,Yeah...
+Dialogue: 0,0:14:57.94,0:14:59.69,Default,,0,0,0,,People really see\Nthem differently, huh?
+Dialogue: 0,0:15:00.03,0:15:00.91,Default,,0,0,0,,[Uneasiness]
+Dialogue: 0,0:15:00.90,0:15:02.99,Default,,0,0,0,,This is turning into a\Nfull-on occult session...
+Dialogue: 0,0:15:03.20,0:15:05.33,Default,,0,0,0,,Now of all times? Seriously?
+Dialogue: 0,0:15:05.36,0:15:06.53,Default,,0,0,0,,Well, here we go again.
+Dialogue: 0,0:15:06.87,0:15:08.75,Default,,0,0,0,,Alright, even for\Nyou occult-haters,
+Dialogue: 0,0:15:08.78,0:15:11.24,Default,,0,0,0,,I’ll share a thought that\Nmight make you go “oh?”
+Dialogue: 0,0:15:11.70,0:15:14.58,Default,,0,0,0,,Just assume, for a second, that\Nyou’ll become a ghost someday too.
+Dialogue: 0,0:15:15.08,0:15:17.12,Default,,0,0,0,,You’d get unlimited\Naccess to that girl’s butt.
+Dialogue: 0,0:15:17.50,0:15:17.67,Default,,0,0,0,,Creepy old man alert.
+Dialogue: 0,0:15:17.67,0:15:18.92,Default,,0,0,0,,Creepy old man alert.\N[Creepy old man alert.]
+Dialogue: 0,0:15:18.92,0:15:19.09,Default,,0,0,0,,[Creepy old man alert.]
+Dialogue: 0,0:15:19.67,0:15:21.46,Default,,0,0,0,,I said for a second, okay?
+Dialogue: 0,0:15:21.96,0:15:24.25,Default,,0,0,0,,Nobody cares if\Nyou're a butt guy or not.
+Dialogue: 0,0:15:24.76,0:15:26.51,Default,,0,0,0,,Still, there’s a lot of them.
+Dialogue: 0,0:15:26.55,0:15:27.59,Default,,0,0,0,,It’s kinda abnormal.
+Dialogue: 0,0:15:28.39,0:15:29.47,Default,,0,0,0,,Is it the store’s fault?
+Dialogue: 0,0:15:30.18,0:15:31.77,Default,,0,0,0,,Or is it that girl?
+Dialogue: 0,0:15:32.56,0:15:35.40,Default,,0,0,0,,Yaeko, did you see\Nanything weird while working?
+Dialogue: 0,0:15:35.48,0:15:36.61,Default,,0,0,0,,Nah, not at all.
+Dialogue: 0,0:15:36.90,0:15:37.82,Default,,0,0,0,,I see.
+Dialogue: 0,0:15:38.06,0:15:39.73,Default,,0,0,0,,You weren’t really\Npaying attention.
+Dialogue: 0,0:15:40.02,0:15:42.02,Default,,0,0,0,,Is there any pattern\Nin how they appear?
+Dialogue: 0,0:15:43.07,0:15:44.57,Default,,0,0,0,,I want them to look less scary.
+Dialogue: 0,0:15:44.86,0:15:48.57,Default,,0,0,0,,It's possible, but it depends on\Nghost and your condition at the time.
+Dialogue: 0,0:15:48.87,0:15:52.29,Default,,0,0,0,,You’ll get used to it. Think of it\Nas an “aha!” kind of experience.
+Dialogue: 0,0:15:52.45,0:15:52.66,Default,,0,0,0,,Huh...
+Dialogue: 0,0:15:52.66,0:15:52.91,Default,,0,0,0,,Huh...\N[Sigh]
+Dialogue: 0,0:15:52.91,0:15:53.29,Default,,0,0,0,,[Sigh]
+Dialogue: 0,0:15:53.29,0:15:55.75,Default,,0,0,0,,Not having patterns\Nfeels kinda off.
+Dialogue: 0,0:15:55.91,0:15:59.46,Default,,0,0,0,,Don’t assume everything about\Nothers can be explained with logic.
+Dialogue: 0,0:15:59.63,0:16:00.97,Default,,0,0,0,,That’s just arrogance.
+Dialogue: 0,0:16:01.25,0:16:01.92,Default,,0,0,0,,Ah... sorry.
+Dialogue: 0,0:16:01.92,0:16:02.42,Default,,0,0,0,,Ah... sorry.\N[Sigh]
+Dialogue: 0,0:16:02.42,0:16:02.71,Default,,0,0,0,,[Sigh]
+Dialogue: 0,0:16:03.34,0:16:05.59,Default,,0,0,0,,Anyway, we won’t know\Nif it’s safe till we check.
+Dialogue: 0,0:16:06.01,0:16:07.85,Default,,0,0,0,,Can I go into the café myself?
+Dialogue: 0,0:16:08.22,0:16:10.01,Default,,0,0,0,,Sure, if you go as\Na regular customer.
+Dialogue: 0,0:16:10.60,0:16:12.19,Default,,0,0,0,,[Kitchen lily]
+Dialogue: 0,0:16:12.22,0:16:13.89,Default,,0,0,0,,[Menu]
+Dialogue: 0,0:16:14.06,0:16:14.94,Default,,0,0,0,,Alright, feed me!
+Dialogue: 0,0:16:15.23,0:16:18.40,Default,,0,0,0,,He ordered all the most expensive\Nstuff, like he’s been waiting for this.
+Dialogue: 0,0:16:18.60,0:16:20.81,Default,,0,0,0,,Butter-grilled\Noysters. Here you go.
+Dialogue: 0,0:16:20.81,0:16:21.39,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:16:22.44,0:16:23.19,Default,,0,0,0,,That girl, huh?
+Dialogue: 0,0:16:23.90,0:16:25.40,Default,,0,0,0,,She doesn’t seem weird...
+Dialogue: 0,0:16:25.69,0:16:26.82,Default,,0,0,0,,Look more carefully.
+Dialogue: 0,0:16:31.20,0:16:32.12,Default,,0,0,0,,Ah, there it is.
+Dialogue: 0,0:16:32.16,0:16:33.08,Default,,0,0,0,,You saw it?
+Dialogue: 0,0:16:33.12,0:16:34.41,Default,,0,0,0,,I’ll draw it for you again.
+Dialogue: 0,0:16:34.66,0:16:35.33,Default,,0,0,0,,Huh?
+Dialogue: 0,0:16:35.33,0:16:35.62,Default,,0,0,0,,[Customer can use this note freely]
+Dialogue: 0,0:16:35.62,0:16:38.25,Default,,0,0,0,,[Customer can use this note freely]\NThat girl gets possessed way too easily, seriously.
+Dialogue: 0,0:16:38.25,0:16:38.54,Default,,0,0,0,,[Customer can use this note freely]
+Dialogue: 0,0:16:38.54,0:16:39.75,Default,,0,0,0,,[Customer can use this note freely]\NThere are tons of creeps on her.
+Dialogue: 0,0:16:39.75,0:16:40.04,Default,,0,0,0,,There are tons of creeps on her.
+Dialogue: 0,0:16:40.17,0:16:41.34,Default,,0,0,0,,So it’s not the café.
+Dialogue: 0,0:16:41.34,0:16:43.26,Default,,0,0,0,,She’s the cause. Good to know.
+Dialogue: 0,0:16:43.38,0:16:45.22,Default,,0,0,0,,That’s not good.\NThat’s really sad.
+Dialogue: 0,0:16:45.21,0:16:46.59,Default,,0,0,0,,Why would you say “good”?
+Dialogue: 0,0:16:46.92,0:16:50.13,Default,,0,0,0,,If it were the café, I’d have to do\Nweird stuff right inside the shop.
+Dialogue: 0,0:16:50.68,0:16:52.68,Default,,0,0,0,,Imagine acting\Nstrange all of a sudden—
+Dialogue: 0,0:16:52.72,0:16:54.31,Default,,0,0,0,,They’d probably call the cops.
+Dialogue: 0,0:16:54.85,0:16:55.31,Default,,0,0,0,,Well, I’d just say “it’s a contemporary dance” and play it off.
+Dialogue: 0,0:16:55.31,0:16:57.94,Default,,0,0,0,,Well, I’d just say “it’s a contemporary dance” and play it off.\N[Contemporary dance performance by unknown]
+Dialogue: 0,0:16:57.94,0:16:58.32,Default,,0,0,0,,[Contemporary dance performance by unknown]
+Dialogue: 0,0:16:58.31,0:16:59.10,Default,,0,0,0,,Fair point.
+Dialogue: 0,0:17:00.73,0:17:02.77,Default,,0,0,0,,The customers keep\Nglancing at her, huh?
+Dialogue: 0,0:17:03.57,0:17:06.20,Default,,0,0,0,,Yeah, well she’s\Ncheerful and charming.
+Dialogue: 0,0:17:06.65,0:17:10.61,Default,,0,0,0,,It’s more than that. People instinctively\Nlook toward presence, y’know?
+Dialogue: 0,0:17:11.16,0:17:13.75,Default,,0,0,0,,With that many spirits on\Nher, of course they’re watching.
+Dialogue: 0,0:17:14.41,0:17:17.46,Default,,0,0,0,,All the customers\Nwere looking at her.
+Dialogue: 0,0:17:19.41,0:17:20.75,Default,,0,0,0,,Last orders, everyone.
+Dialogue: 0,0:17:20.75,0:17:23.34,Default,,0,0,0,,Then I’ll have the\Nseasonal fruit... um, soufflé?
+Dialogue: 0,0:17:23.34,0:17:26.68,Default,,0,0,0,,Make mine the fruit\Npancakes. The expensive ones.
+Dialogue: 0,0:17:27.26,0:17:32.64,Default,,0,0,0,,Wait, hold up. If I’m the one paying,\Nwhy do I have to cover that much?
+Dialogue: 0,0:17:34.35,0:17:35.69,Default,,0,0,0,,Thanks for waiting!
+Dialogue: 0,0:17:35.97,0:17:38.18,Default,,0,0,0,,Are these the people\Nyou wanted to introduce?
+Dialogue: 0,0:17:38.23,0:17:39.02,Default,,0,0,0,,Yup!
+Dialogue: 0,0:17:39.18,0:17:41.43,Default,,0,0,0,,Hello, I’m Shio Inukai!
+Dialogue: 0,0:17:41.48,0:17:42.61,Default,,0,0,0,,Hello there.
+Dialogue: 0,0:17:43.15,0:17:44.78,Default,,0,0,0,,Which one’s Yaeko’s boyfriend?
+Dialogue: 0,0:17:46.15,0:17:46.82,Default,,0,0,0,,No one.
+Dialogue: 0,0:17:47.15,0:17:48.28,Default,,0,0,0,,Hey, kid.
+Dialogue: 0,0:17:48.53,0:17:51.53,Default,,0,0,0,,Sorry to jump right in, but\Ncan I ask you a few things?
+Dialogue: 0,0:17:51.53,0:17:52.07,Default,,0,0,0,,Sure!
+Dialogue: 0,0:17:52.11,0:17:55.28,Default,,0,0,0,,First—Do you often hear weird\Nsounds when no one’s there?
+Dialogue: 0,0:17:55.58,0:17:58.67,Default,,0,0,0,,Yeah, all the\Ntime. Since forever!
+Dialogue: 0,0:17:58.70,0:18:00.58,Default,,0,0,0,,Second—Do you get\Nunusually hungry?
+Dialogue: 0,0:18:00.71,0:18:05.21,Default,,0,0,0,,Oh yeah. I could eat 10\Nbowls of ramen. Since forever!
+Dialogue: 0,0:18:05.50,0:18:06.25,Default,,0,0,0,,It’s confirmed.
+Dialogue: 0,0:18:06.46,0:18:08.42,Default,,0,0,0,,Yeah, she’s definitely\Nprone to spirits.
+Dialogue: 0,0:18:09.34,0:18:11.26,Default,,0,0,0,,Now how do I\Nexplain this to her...
+Dialogue: 0,0:18:11.72,0:18:14.06,Default,,0,0,0,,She just brushed it off\Nas “Since forever..” Damn.
+Dialogue: 0,0:18:14.43,0:18:17.77,Default,,0,0,0,,Huh!? I’m... prone\Nto spirits? Me?
+Dialogue: 0,0:18:18.68,0:18:20.47,Default,,0,0,0,,Mister, are you a Ghostbuster?
+Dialogue: 0,0:18:20.48,0:18:22.82,Default,,0,0,0,,Can you use some\Nkind of awesome force?
+Dialogue: 0,0:18:23.35,0:18:24.10,Default,,0,0,0,,What?
+Dialogue: 0,0:18:24.23,0:18:27.53,Default,,0,0,0,,Ah, well, guess she can find\Nout all this stuff the messy way.
+Dialogue: 0,0:18:28.23,0:18:30.73,Default,,0,0,0,,There's nothing here.\NMaybe... right here.
+Dialogue: 0,0:18:31.03,0:18:32.16,Default,,0,0,0,,Evil spirit, be gone!
+Dialogue: 0,0:18:32.40,0:18:33.53,Default,,0,0,0,,Here you go!
+Dialogue: 0,0:18:33.74,0:18:34.99,Default,,0,0,0,,That’s... quick acceptance.
+Dialogue: 0,0:18:35.53,0:18:38.74,Default,,0,0,0,,Girls tend to accept this\Nkind of stuff pretty easily.
+Dialogue: 0,0:18:39.20,0:18:42.04,Default,,0,0,0,,Guys either demand full explanation,\Ntotally deny it, or are diehard fans.
+Dialogue: 0,0:18:42.08,0:18:45.08,Default,,0,0,0,,It’s usually one of those\Nthree types with dudes.
+Dialogue: 0,0:18:45.46,0:18:47.67,Default,,0,0,0,,So, you don’t like\Nhaving spirits on you?
+Dialogue: 0,0:18:47.84,0:18:49.05,Default,,0,0,0,,Of course I don’t!
+Dialogue: 0,0:18:49.09,0:18:50.30,Default,,0,0,0,,What should I do?
+Dialogue: 0,0:18:50.63,0:18:54.05,Default,,0,0,0,,Then let’s kindly ask the\Nspirits to leave you alone.
+Dialogue: 0,0:18:56.09,0:18:56.17,Default,,0,0,0,,Quit staring at this young girl’s butt.
+Dialogue: 0,0:18:56.18,0:18:57.77,Default,,0,0,0,,Quit staring at this young girl’s butt.\N[Hitting]
+Dialogue: 0,0:18:57.76,0:18:57.97,Default,,0,0,0,,[Hitting]
+Dialogue: 0,0:18:57.97,0:18:59.47,Default,,0,0,0,,You damn future\Nhell-bound creeps!
+Dialogue: 0,0:18:59.77,0:19:00.85,Default,,0,0,0,,Scram!
+Dialogue: 0,0:19:00.97,0:19:03.18,Default,,0,0,0,,C’mon, we were just looking...
+Dialogue: 0,0:19:04.19,0:19:06.19,Default,,0,0,0,,That wasn’t “kindly\Nasking” at all.
+Dialogue: 0,0:19:06.48,0:19:07.06,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:19:07.15,0:19:10.03,Default,,0,0,0,,I said the polite version\Nfirst because it sounds nice.
+Dialogue: 0,0:19:10.48,0:19:13.32,Default,,0,0,0,,But most spirits act cocky\Nsince they know they’re unseen.
+Dialogue: 0,0:19:13.99,0:19:17.33,Default,,0,0,0,,So in the end, this is the\Nonly way to get rid of them.
+Dialogue: 0,0:19:17.32,0:19:21.07,Default,,0,0,0,,After preaching about\Nhow ghosts are just people...
+Dialogue: 0,0:19:21.50,0:19:22.42,Default,,0,0,0,,You know...
+Dialogue: 0,0:19:22.62,0:19:24.91,Default,,0,0,0,,“Don’t date! Focus on studying!”
+Dialogue: 0,0:19:24.96,0:19:29.71,Default,,0,0,0,,“But aren’t you guys dating?\NNice, enjoy your youth!”
+Dialogue: 0,0:19:30.17,0:19:31.92,Default,,0,0,0,,It's like a school's\Ndouble standard.
+Dialogue: 0,0:19:32.26,0:19:33.55,Default,,0,0,0,,That logic is so annoying.
+Dialogue: 0,0:19:33.92,0:19:36.01,Default,,0,0,0,,Still, gotta say\Nthe nice stuff first.
+Dialogue: 0,0:19:36.76,0:19:39.81,Default,,0,0,0,,Hey look. It’s rare to\Ngather this many in one go.
+Dialogue: 0,0:19:40.31,0:19:43.19,Default,,0,0,0,,Weren’t you the one talking\Nabout unlimited butt access?
+Dialogue: 0,0:19:43.56,0:19:48.69,Default,,0,0,0,,Anyway, I dealt with the ones\Nthat’ll leave when asked nicely.
+Dialogue: 0,0:19:49.40,0:19:51.03,Default,,0,0,0,,The problem starts now.
+Dialogue: 0,0:19:54.07,0:19:55.49,Default,,0,0,0,,Don’t make eye contact.
+Dialogue: 0,0:19:55.49,0:19:57.16,Default,,0,0,0,,Act normal. Don’t panic.
+Dialogue: 0,0:19:57.49,0:19:59.83,Default,,0,0,0,,That one only\Ncares about itself.
+Dialogue: 0,0:19:59.87,0:20:02.54,Default,,0,0,0,,It hasn’t even noticed\Nthe others got removed.
+Dialogue: 0,0:20:02.95,0:20:06.45,Default,,0,0,0,,But if it realizes we\Nnoticed it, that’ll be trouble.
+Dialogue: 0,0:20:08.08,0:20:11.54,Default,,0,0,0,,I hoped one like that\Nwasn’t here... but it is.
+Dialogue: 0,0:20:12.13,0:20:13.01,Default,,0,0,0,,Just great.
+Dialogue: 0,0:20:13.55,0:20:17.05,Default,,0,0,0,,Well, Shio-chan’s unfazed,\Nso we could ignore it.
+Dialogue: 0,0:20:17.05,0:20:20.76,Default,,0,0,0,,But that type sometimes\Njumps to kind girls like Yaeko.
+Dialogue: 0,0:20:22.14,0:20:22.18,Default,,0,0,0,,So, an evil spirit?
+Dialogue: 0,0:20:22.18,0:20:23.97,Default,,0,0,0,,So, an evil spirit?\N[Panting]
+Dialogue: 0,0:20:23.97,0:20:26.31,Default,,0,0,0,,[Panting]
+Dialogue: 0,0:20:26.94,0:20:27.02,Default,,0,0,0,,[Cackling]
+Dialogue: 0,0:20:27.02,0:20:30.11,Default,,0,0,0,,[Cackling]\NNah, more like just a clingy personality.
+Dialogue: 0,0:20:30.11,0:20:30.90,Default,,0,0,0,,[Cackling]
+Dialogue: 0,0:20:30.90,0:20:32.99,Default,,0,0,0,,[Cackling]\NTold you—ghosts are just people.
+Dialogue: 0,0:20:32.98,0:20:33.06,Default,,0,0,0,,[Cackling]
+Dialogue: 0,0:20:33.78,0:20:35.03,Default,,0,0,0,,Basically a stalker.
+Dialogue: 0,0:20:35.49,0:20:40.70,Default,,0,0,0,,Yeah, now that you say it,\Nit’s not scary—just plain gross.
+Dialogue: 0,0:20:41.33,0:20:44.17,Default,,0,0,0,,Would a stalker leave\Nif you just told them to?
+Dialogue: 0,0:20:45.12,0:20:46.04,Default,,0,0,0,,Nope.
+Dialogue: 0,0:20:46.16,0:20:47.08,Default,,0,0,0,,Exactly.
+Dialogue: 0,0:20:47.46,0:20:49.59,Default,,0,0,0,,We have police\Nfor living stalkers.
+Dialogue: 0,0:20:49.71,0:20:52.51,Default,,0,0,0,,So what do we do\Nwith the dead ones?
+Dialogue: 0,0:20:52.50,0:20:55.25,Default,,0,0,0,,What we need is a real exorcist.
+Dialogue: 0,0:20:55.26,0:20:58.56,Default,,0,0,0,,One who can force spirits to\Nmove on, not just ask nicely.
+Dialogue: 0,0:20:58.93,0:21:01.68,Default,,0,0,0,,But Mogura, you can’t\Ndo exorcisms, right?
+Dialogue: 0,0:21:01.93,0:21:04.14,Default,,0,0,0,,I can’t—but I know\Nsomeone who can.
+Dialogue: 0,0:21:04.56,0:21:06.44,Default,,0,0,0,,Real ones are rare.
+Dialogue: 0,0:21:06.43,0:21:08.02,Default,,0,0,0,,And insanely expensive.
+Dialogue: 0,0:21:08.39,0:21:11.10,Default,,0,0,0,,But I have a way\Nto work around that.
+Dialogue: 0,0:21:11.73,0:21:15.53,Default,,0,0,0,,Just know the guy’s rougher and\Ngrumpier than me—watch your tone.
+Dialogue: 0,0:21:16.36,0:21:18.65,Default,,0,0,0,,You're... you're looking at me.
+Dialogue: 0,0:21:20.07,0:21:23.95,Default,,0,0,0,,I heard you whispering\Nbehind my back...
+Dialogue: 0,0:21:24.20,0:21:26.83,Default,,0,0,0,,Were you talking\Ntrash? You were, right?
+Dialogue: 0,0:21:26.83,0:21:29.00,Default,,0,0,0,,Do you hate me or something?
+Dialogue: 0,0:21:29.46,0:21:30.50,Default,,0,0,0,,Crap!
+Dialogue: 0,0:21:31.00,0:21:32.88,Default,,0,0,0,,He knows we noticed him!
+Dialogue: 0,0:21:33.21,0:21:33.84,Default,,0,0,0,,Run!
+Dialogue: 0,0:21:33.88,0:21:34.51,Default,,0,0,0,,What!?
+Dialogue: 0,0:21:36.34,0:21:38.43,Default,,0,0,0,,He’s gonna go full\Nclingy ghost mode!
+Dialogue: 0,0:21:40.05,0:21:42.85,Default,,0,0,0,,Just get rid of\Nthe ghost already!
+Dialogue: 0,0:21:43.68,0:21:47.89,Default,,0,0,0,,You moron! You think\Nyou can just beat up spirits?
+Dialogue: 0,0:21:48.77,0:21:51.27,Default,,0,0,0,,Then go find some\N“holy sword of ghosts,”
+Dialogue: 0,0:21:51.31,0:21:54.52,Default,,0,0,0,,join the ghost slaying squad,\Nmake up a cool technique—
+Dialogue: 0,0:21:54.52,0:21:58.27,Default,,0,0,0,,then go heroically defeat\Nit and die in the process—
+Dialogue: 0,0:21:58.36,0:21:59.24,Default,,0,0,0,,and become a ghost yourself.
+Dialogue: 0,0:21:59.24,0:22:00.53,Default,,0,0,0,,[You die and become a ghost.]
+Dialogue: 0,0:22:01.03,0:22:03.74,Default,,0,0,0,,Then maybe I’ll perform\Nan exorcism on you.
+Dialogue: 0,0:22:12.75,0:22:16.09,Default,,0,0,0,,Hey. Tasteless.
+Dialogue: 0,0:22:16.09,0:22:19.93,Default,,0,0,0,,A faith vessel swarmed\Nwith conductors,
+Dialogue: 0,0:22:19.92,0:22:22.46,Default,,0,0,0,,ha—won't even bend.
+Dialogue: 0,0:22:23.39,0:22:27.69,Default,,0,0,0,,This town's nature just\Nempty boasts clashing.
+Dialogue: 0,0:22:27.72,0:22:28.80,Default,,0,0,0,,Ah, what should I do?
+Dialogue: 0,0:22:28.81,0:22:30.02,Default,,0,0,0,,Now that I see your true form—
+Dialogue: 0,0:22:30.02,0:22:32.36,Default,,0,0,0,,what's opened can't be shut,
+Dialogue: 0,0:22:32.39,0:22:34.27,Default,,0,0,0,,those days won't return.
+Dialogue: 0,0:22:34.27,0:22:35.98,Default,,0,0,0,,Between existence and illusion,
+Dialogue: 0,0:22:36.02,0:22:37.86,Default,,0,0,0,,still trapped in\Na sleeping home,
+Dialogue: 0,0:22:37.86,0:22:39.61,Default,,0,0,0,,prayers and souls never freed.
+Dialogue: 0,0:22:39.65,0:22:41.82,Default,,0,0,0,,A story too heavy for words.
+Dialogue: 0,0:22:48.62,0:22:50.12,Default,,0,0,0,,Fly, all jumbled up.
+Dialogue: 0,0:22:52.21,0:22:55.17,Default,,0,0,0,,Drenched in drunkenness,
+Dialogue: 0,0:22:55.17,0:22:57.67,Default,,0,0,0,,stumble beyond—
+Dialogue: 0,0:22:57.67,0:22:59.55,Default,,0,0,0,,Even the world's knights
+Dialogue: 0,0:22:59.55,0:23:03.51,Default,,0,0,0,,can't look away now,
+Dialogue: 0,0:23:03.55,0:23:04.72,Default,,0,0,0,,just grit your teeth.
+Dialogue: 0,0:23:04.97,0:23:06.81,Default,,0,0,0,,Everything, down to the heart,
+Dialogue: 0,0:23:06.80,0:23:09.64,Default,,0,0,0,,shattered beyond repair.
+Dialogue: 0,0:23:09.77,0:23:11.98,Default,,0,0,0,,Let's all fade away.
+Dialogue: 0,0:23:12.27,0:23:14.06,Default,,0,0,0,,Even a pathless illusion—
+Dialogue: 0,0:23:14.06,0:23:17.69,Default,,0,0,0,,I won't let go of your hand.
+Dialogue: 0,0:23:18.27,0:23:20.81,Default,,0,0,0,,Ah, how dull.
+Dialogue: 0,0:23:21.57,0:23:25.37,Default,,0,0,0,,A vessel stuffed\Nwith hollow landlords,
+Dialogue: 0,0:23:25.36,0:23:27.95,Default,,0,0,0,,ha—futile.
+Dialogue: 0,0:23:28.87,0:23:33.08,Default,,0,0,0,,This town's slope—where\Nprayers collide.
+Dialogue: 0,0:23:35.52,0:23:39.76,Default,,0,0,0,,[Episode 3 - Gathered Manpower]
